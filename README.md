@@ -16,7 +16,7 @@ Create a room, invite your friends and watch one video in real time, with role-b
 
 </div>
 
-> **Note:** the backend runs on a free hosting tier and goes to sleep after a period of inactivity. The first visit can take up to a minute to wake it up. After that everything is instant.
+> **Note:** the backend runs on a free hosting tier and goes to sleep after a period of inactivity. The first visit can take up to a minute to wake it up. After that everything is instant...
 
 ---
 
